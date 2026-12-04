@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+html, body, #root { height: 100%; margin: 0; background: #0B0E14; overscroll-behavior: none; }
+.leaflet-container { background: #0B0E14; font-family: inherit; }
+.sonar { position: relative; width: 40px; height: 40px; display: grid; place-items: center; }
+.sonar b { position: relative; z-index: 2; min-width: 30px; padding: 2px 5px; border-radius: 999px; background: #0B0E14; border: 2px solid var(--c); color: var(--c); font: 700 11px 'JetBrains Mono', monospace; font-variant-numeric: tabular-nums; text-align: center; }
+.sonar.dashed b { border-style: dashed; opacity: .75; }
+.sonar i { position: absolute; inset: 6px; border-radius: 50%; border: 2px solid var(--c); animation: ring 2s ease-out infinite; }
+@keyframes ring { from { transform: scale(.6); opacity: .9; } to { transform: scale(var(--s)); opacity: 0; } }
+.flow { stroke-dasharray: 10 14; animation: flow 900ms linear infinite; }
+@keyframes flow { to { stroke-dashoffset: -24; } }
+.pulse-red { animation: sos 1s ease-in-out infinite; }
+@keyframes sos { 50% { opacity: .55; } }
